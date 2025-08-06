@@ -1,0 +1,1 @@
+alert tcp any any -> any 9999 (msg:"Custom TCP Port 9999 Access Detected"; flags:S; classtype:attempted-recon; sid:1000012; rev:00001;)
